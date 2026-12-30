@@ -396,3 +396,15 @@ strong{font-weight:700}
 .school svg g[class^="p-"]{cursor:pointer}
 .school svg>:not(g),.school .pal{pointer-events:none}
 .links a{display:inline-block;padding-block:.2rem}
+
+/* cookie choices */
+.cookies{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--butter);color:var(--on-block,#1C4550);border-top:4px solid var(--e-learning);padding-block:1rem;max-height:70vh;overflow:auto}
+.cookies[hidden]{display:none}
+.cookies .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.cookies .wrap>div:first-child{flex:1 1 24rem}
+.cookies h2{font-size:1.25rem;margin-bottom:.3rem}
+.cookies a{color:inherit}
+.cookies-b{display:flex;flex-wrap:wrap;gap:.8rem}
+.cookies .btn{--block:var(--c-school);--edge:var(--e-school)}
+.aslink{background:none;border:0;padding:.4rem 0;font:inherit;color:inherit;text-decoration:underline;text-align:left;cursor:pointer;min-height:44px}
+@media print{.cookies{display:none}}
