@@ -24,6 +24,12 @@
     window.sc_project = PROJECT;
     window.sc_security = SECURITY;
     window.sc_invisible = 1;
+    /* Only the counter itself may load. Statcounter's screen recorder (recorder.js) stays blocked,
+       because the privacy page says we do not record anyone's screen. */
+    var m = D.createElement('meta');
+    m.httpEquiv = 'Content-Security-Policy';
+    m.content = "script-src 'self' 'unsafe-inline' https://www.statcounter.com/counter/counter.js https://www.statcounter.com/counter/detect.js";
+    D.head.appendChild(m);
     var s = D.createElement('script');
     s.async = true;
     s.src = 'https://www.statcounter.com/counter/counter.js';
